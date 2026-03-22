@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "SelfMarket"
+  type: workspace
+
+collections:
+  - name: "Backend API"
+    path: "collections/Backend API"
+
+specs:
+
+docs: ''
