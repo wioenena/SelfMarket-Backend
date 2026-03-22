@@ -1,0 +1,6 @@
+
+[*]
+
+# ReSharper properties
+resharper_blank_lines_before_block_statements = 1
+resharper_braces_for_ifelse = required

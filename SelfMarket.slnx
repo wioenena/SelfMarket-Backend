@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Infrastructure/">
+    <Project Path="src/Infrastructure/SelfMarket.Persistence/SelfMarket.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SelfMarket.Architecture.Tests/SelfMarket.Architecture.Tests.csproj" />
+  </Folder>
+  <Project Path="src/SelfMarket.Application/SelfMarket.Application.csproj" />
+  <Project Path="src/SelfMarket.Domain/SelfMarket.Domain.csproj" />
+  <Project Path="src/SelfMarket.Presentation/SelfMarket.Presentation.csproj" />
+</Solution>
